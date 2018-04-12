@@ -9,8 +9,10 @@ The following is a list of transforms supported by the engine. Note that the tra
 | [[AD group scope to string]] | Converts the active directory groupType attribute into the FIM portal group scope strings (Global, Universal, DomainLocal) |
 | [[AD group type to string]] | Converts the active directory groupType attribute into the FIM portal group type strings (Security, Distribution) |
 | [[Apply bitmask]] | Applies a specific value to a bitmask |
+| [[Binary GUID]] | Converts binary GUID values to string values and vice-versa |
 | [[Bitmask to Boolean]] | Converts a bitmasked value to its Boolean representation |
 | [[Boolean values to bitmask]] | Applies one or more flags to a bitmask based on an incoming Boolean value |
+| [[C# script]] | Allows the use of a custom C# script to transform values |
 | [[Concatenate string]] | Concatenates multiple values into a single value using a specified delimiter |
 | [[Conditional flow on string comparison]] | Conditionally flows a value based  on a string comparison |
 | [[Cryptographic hash]] | Performs a one-way SHA hash of an incoming value |
@@ -26,12 +28,14 @@ The following is a list of transforms supported by the engine. Note that the tra
 | [[Multivalued to single-valued]] | Returns a single value from a multivalued attribute |
 | [[Number calculation]] | Performs simple math operations on a value |
 | [[Portal group strings to AD groupType]] | Converts the portal group strings (Global, Universal, DomainLocal and Security, Distribution) to the appropriate groupType bitmask value |
+| [[Powershell script]] | Allows the use of a custom powershell script to transform values |
 | [[Regex find and replace]] | Substitutes patterns in a string using .NET regular expressions |
 | [[Remove diacritics]] | Removes diacritics from Unicode characters |
 | [[SID to domain]] | Extracts the domain from a user SID |
 | [[SID to string (bi-directional)]] | Converts a binary string to its string format and vice versa |
 | [[Simple lookup]] | Performs a lookup from an inbuilt table for a replacement value |
 | [[String case]] | Modifies the casing of a string |
+| [[String find and replace]] | Matches and replaces a value within a string |
 | [[Split string]] | Splits a string using the specified characters |
 | [[Substring]] | Extracts part of a string |
 | [[Trim string]] | Removes leading and trailing spaces from a string |
