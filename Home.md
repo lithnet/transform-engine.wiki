@@ -9,7 +9,7 @@ The following is a list of transforms supported by the engine. Note that the tra
 | [[AD group scope to string]] | Converts the active directory groupType attribute into the FIM portal group scope strings (Global, Universal, DomainLocal) |
 | [[AD group type to string]] | Converts the active directory groupType attribute into the FIM portal group type strings (Security, Distribution) |
 | [[Apply bitmask]] | Applies a specific value to a bitmask |
-| [[Binary GUID]] | Converts binary GUID values to string values and vice-versa |
+| [[Binary GUID converter]] | Converts binary GUID values to string values and vice-versa |
 | [[Bitmask to Boolean]] | Converts a bitmasked value to its Boolean representation |
 | [[Boolean values to bitmask]] | Applies one or more flags to a bitmask based on an incoming Boolean value |
 | [[C# script]] | Allows the use of a custom C# script to transform values |
